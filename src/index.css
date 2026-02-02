@@ -1,0 +1,487 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900;
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-md font-medium transition-all duration-200 focus:outline-none;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-blue-700;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-white hover:bg-blue-400;
+  }
+
+  .btn-outline {
+    @apply border border-gray-300 hover:bg-gray-100;
+  }
+
+  .form-input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-md p-6;
+  }
+
+  /* Enhanced Hospital Management System Styles */
+  .sidebar-item {
+    @apply relative flex items-center px-3 py-3 text-sm font-medium rounded-xl transition-all duration-300 hover:scale-105 transform;
+  }
+
+  .sidebar-item-active {
+    @apply text-white shadow-lg;
+  }
+
+  .sidebar-item-inactive {
+    @apply text-slate-300 hover:bg-slate-700/50 hover:text-white hover:shadow-md;
+  }
+
+  .notification-badge {
+    @apply px-2 py-1 text-xs font-bold rounded-full animate-pulse shadow-lg;
+  }
+
+  .medical-cross {
+    @apply w-6 h-6 text-blue-600;
+  }
+
+  .glass-morphism {
+    @apply bg-white/95 backdrop-blur-lg border border-gray-200/60;
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+
+  .scrollbar-thumb-slate-600 {
+    scrollbar-color: rgb(71 85 105) transparent;
+  }
+
+  .scrollbar-track-slate-800 {
+    scrollbar-color: rgb(30 41 59) transparent;
+  }
+}
+
+@layer utilities {
+  /* Hospital Management System Custom Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes pulseGlow {
+    0%,
+    100% {
+      opacity: 1;
+      box-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+    }
+    50% {
+      opacity: 0.8;
+      box-shadow: 0 0 20px rgba(59, 130, 246, 0.8);
+    }
+  }
+
+  @keyframes bounceIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+    70% {
+      transform: scale(0.9);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200px 0;
+    }
+    100% {
+      background-position: calc(200px + 100%) 0;
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.3s ease-out;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.3s ease-out;
+  }
+
+  .animate-pulse-glow {
+    animation: pulseGlow 2s infinite;
+  }
+
+  .animate-bounce-in {
+    animation: bounceIn 0.6s ease-out;
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s infinite linear;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      transparent 100%
+    );
+    background-size: 200px 100%;
+  }
+
+  /* Medical themed colors */
+  .medical-blue {
+    @apply bg-blue-500 text-white;
+  }
+
+  .medical-green {
+    @apply bg-green-500 text-white;
+  }
+
+  .medical-red {
+    @apply bg-red-500 text-white;
+  }
+
+  .medical-purple {
+    @apply bg-purple-500 text-white;
+  }
+
+  /* Enhanced hover effects */
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/25;
+  }
+
+  /* Glass morphism utilities */
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+
+  .glass-dark {
+    @apply bg-black/10 backdrop-blur-md border border-black/20;
+  }
+
+  /* Enhanced responsive design */
+  .mobile-friendly {
+    @apply touch-manipulation select-none;
+  }
+
+  /* Custom scrollbar for webkit browsers */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-slate-800;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-slate-600 rounded-full;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-500;
+  }
+
+  /* Status indicators */
+  .status-online {
+    @apply bg-green-400 border-2 border-white shadow-sm;
+  }
+
+  .status-offline {
+    @apply bg-gray-400 border-2 border-white shadow-sm;
+  }
+
+  .status-busy {
+    @apply bg-red-400 border-2 border-white shadow-sm;
+  }
+
+  /* Emergency alert styles */
+  .emergency-alert {
+    @apply bg-red-50 border-l-4 border-red-500 animate-pulse;
+  }
+
+  .high-priority {
+    @apply bg-orange-50 border-l-4 border-orange-500;
+  }
+
+  .medium-priority {
+    @apply bg-blue-50 border-l-4 border-blue-500;
+  }
+
+  .low-priority {
+    @apply bg-gray-50 border-l-4 border-gray-500;
+  }
+
+  @keyframes ab-bubbleFloat {
+    0% {
+      transform: translateY(100vh) scale(0);
+      opacity: 0;
+    }
+    10% {
+      opacity: 1;
+    }
+    90% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-100vh) scale(1);
+      opacity: 0;
+    }
+  }
+
+  @keyframes ab-bubbleFloatSlow {
+    0% {
+      transform: translateY(100vh) translateX(0px) scale(0);
+      opacity: 0;
+    }
+    10% {
+      opacity: 0.6;
+    }
+    50% {
+      transform: translateY(50vh) translateX(20px) scale(1);
+    }
+    90% {
+      opacity: 0.4;
+    }
+    100% {
+      transform: translateY(-20vh) translateX(-10px) scale(0.8);
+      opacity: 0;
+    }
+  }
+
+  @keyframes ab-bubbleFloatMedium {
+    0% {
+      transform: translateY(100vh) translateX(0px) rotate(0deg) scale(0);
+      opacity: 0;
+    }
+    15% {
+      opacity: 0.8;
+    }
+    50% {
+      transform: translateY(40vh) translateX(-15px) rotate(180deg) scale(1.1);
+    }
+    85% {
+      opacity: 0.6;
+    }
+    100% {
+      transform: translateY(-30vh) translateX(25px) rotate(360deg) scale(0.7);
+      opacity: 0;
+    }
+  }
+
+  .ab-animate-bubble-float {
+    animation: ab-bubbleFloat linear infinite;
+  }
+
+  .ab-animate-bubble-float-slow {
+    animation: ab-bubbleFloatSlow linear infinite;
+  }
+
+  .ab-animate-bubble-float-medium {
+    animation: ab-bubbleFloatMedium linear infinite;
+  }
+
+  /* New enhanced animations */
+  @keyframes ab-waveLeft {
+    0% {
+      transform: translateX(-100%) skewX(-15deg);
+      opacity: 0;
+    }
+    50% {
+      opacity: 0.7;
+      transform: translateX(0%) skewX(0deg);
+    }
+    100% {
+      transform: translateX(100%) skewX(15deg);
+      opacity: 0;
+    }
+  }
+
+  @keyframes ab-waveRight {
+    0% {
+      transform: translateX(100%) skewX(15deg);
+      opacity: 0;
+    }
+    50% {
+      opacity: 0.7;
+      transform: translateX(0%) skewX(0deg);
+    }
+    100% {
+      transform: translateX(-100%) skewX(-15deg);
+      opacity: 0;
+    }
+  }
+
+  @keyframes ab-morphBlob {
+    0%,
+    100% {
+      border-radius: 50% 40% 30% 70% / 60% 30% 70% 40%;
+      transform: scale(1) rotate(0deg);
+    }
+    25% {
+      border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+      transform: scale(1.1) rotate(90deg);
+    }
+    50% {
+      border-radius: 60% 40% 30% 40% / 40% 40% 60% 50%;
+      transform: scale(0.9) rotate(180deg);
+    }
+    75% {
+      border-radius: 40% 50% 60% 30% / 70% 50% 40% 50%;
+      transform: scale(1.05) rotate(270deg);
+    }
+  }
+
+  @keyframes ab-morphDiamond {
+    0%,
+    100% {
+      border-radius: 0%;
+      transform: scale(1) rotate(0deg);
+    }
+    25% {
+      border-radius: 20%;
+      transform: scale(1.2) rotate(45deg);
+    }
+    50% {
+      border-radius: 50%;
+      transform: scale(0.8) rotate(90deg);
+    }
+    75% {
+      border-radius: 30%;
+      transform: scale(1.1) rotate(135deg);
+    }
+  }
+
+  @keyframes ab-morphStar {
+    0%,
+    100% {
+      clip-path: polygon(
+        50% 0%,
+        61% 35%,
+        98% 35%,
+        68% 57%,
+        79% 91%,
+        50% 70%,
+        21% 91%,
+        32% 57%,
+        2% 35%,
+        39% 35%
+      );
+      transform: scale(1) rotate(0deg);
+    }
+    25% {
+      clip-path: polygon(
+        50% 0%,
+        65% 30%,
+        100% 40%,
+        70% 60%,
+        85% 95%,
+        50% 75%,
+        15% 95%,
+        30% 60%,
+        0% 40%,
+        35% 30%
+      );
+      transform: scale(1.15) rotate(72deg);
+    }
+    50% {
+      clip-path: polygon(
+        50% 5%,
+        63% 32%,
+        95% 32%,
+        72% 55%,
+        82% 88%,
+        50% 68%,
+        18% 88%,
+        28% 55%,
+        5% 32%,
+        37% 32%
+      );
+      transform: scale(0.85) rotate(144deg);
+    }
+    75% {
+      clip-path: polygon(
+        50% 2%,
+        59% 38%,
+        96% 38%,
+        66% 59%,
+        76% 94%,
+        50% 72%,
+        24% 94%,
+        34% 59%,
+        4% 38%,
+        41% 38%
+      );
+      transform: scale(1.05) rotate(216deg);
+    }
+  }
+
+  .ab-animate-wave-left {
+    animation: ab-waveLeft linear infinite;
+  }
+
+  .ab-animate-wave-right {
+    animation: ab-waveRight linear infinite;
+  }
+
+  .ab-animate-morph-blob {
+    animation: ab-morphBlob ease-in-out infinite;
+  }
+
+  .ab-animate-morph-diamond {
+    animation: ab-morphDiamond ease-in-out infinite;
+  }
+
+  .ab-animate-morph-star {
+    animation: ab-morphStar ease-in-out infinite;
+  }
+
+  /* Gradient utilities */
+  .ab-bg-gradient-radial {
+    background: radial-gradient(circle, var(--tw-gradient-stops));
+  }
+}

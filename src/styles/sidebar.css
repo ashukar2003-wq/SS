@@ -1,0 +1,96 @@
+/* StatusGear Sidebar Styles */
+
+/* Sidebar item animations and hover effects */
+.sidebar-item {
+  @apply flex items-center py-2.5 px-3 rounded-lg transition-all duration-200 ease-in-out;
+  @apply text-slate-300 hover:text-white hover:bg-slate-700;
+  @apply border border-transparent hover:border-slate-600;
+  @apply transform hover:scale-105 hover:shadow-lg;
+}
+
+.sidebar-item-active {
+  @apply text-white bg-gradient-to-r from-blue-600 to-indigo-600;
+  @apply border-blue-500 shadow-lg;
+  @apply transform scale-105;
+}
+
+.sidebar-item-inactive {
+  @apply hover:bg-slate-700 hover:border-slate-600;
+}
+
+/* Submenu styles */
+.sidebar-submenu {
+  @apply ml-6 space-y-1 border-l border-slate-700 pl-4;
+}
+
+.sidebar-submenu-item {
+  @apply flex items-center py-2 px-3 rounded-md transition-all duration-200;
+  @apply text-slate-400 hover:text-white hover:bg-slate-700;
+  @apply text-sm border border-transparent hover:border-slate-600;
+}
+
+.sidebar-submenu-item-active {
+  @apply text-white bg-slate-700 border-blue-500;
+}
+
+/* Section headers */
+.sidebar-section-header {
+  @apply flex items-center justify-between px-3 py-2 text-sm font-medium;
+  @apply text-slate-300 hover:text-white transition-colors cursor-pointer;
+  @apply rounded-lg hover:bg-slate-800;
+}
+
+/* Animation for expand/collapse */
+.sidebar-section-expanded {
+  @apply transform rotate-90 transition-transform duration-300;
+}
+
+.sidebar-section-collapsed {
+  @apply transform rotate-0 transition-transform duration-300;
+}
+
+/* Smooth transitions */
+.sidebar-transition {
+  @apply transition-all duration-300 ease-in-out;
+}
+
+/* Scrollbar styling */
+.sidebar-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-track {
+  background: rgb(51 65 85);
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-thumb {
+  background: rgb(100 116 139);
+  border-radius: 2px;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgb(148 163 184);
+}
+
+/* Badge styles */
+.sidebar-badge {
+  @apply inline-flex items-center px-2 py-1 rounded-full text-xs font-medium;
+  @apply bg-red-500 text-white animate-pulse;
+}
+
+/* User avatar */
+.sidebar-user-avatar {
+  @apply w-8 h-8 rounded-full flex items-center justify-center text-sm font-medium text-white;
+  @apply bg-gradient-to-br from-green-400 to-green-600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sidebar-item {
+    @apply py-3 px-4;
+  }
+
+  .sidebar-submenu {
+    @apply ml-4 pl-3;
+  }
+}

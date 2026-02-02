@@ -1,0 +1,138 @@
+{
+  "navigationSections": [
+    {
+      "key": "main",
+      "title": "Main Navigation",
+      "icon": "dashboard",
+      "items": [
+        {
+          "key": "dashboard",
+          "title": "Dashboard",
+          "path": "/dashboard",
+          "icon": "dashboard",
+          "roles": ["admin", "user", "manager"],
+          "description": "Main dashboard overview"
+        }
+      ]
+    },
+    {
+      "key": "management",
+      "title": "Management",
+      "icon": "users",
+      "items": [
+        {
+          "key": "users",
+          "title": "Users",
+          "path": "/users",
+          "icon": "users",
+          "roles": ["admin", "manager"],
+          "description": "User management and permissions",
+          "badge": "5"
+        }
+      ]
+    },
+    {
+      "key": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "items": [
+        {
+          "key": "profile",
+          "title": "Profile",
+          "path": "/settings/profile",
+          "icon": "user",
+          "roles": ["admin", "user", "manager"],
+          "description": "User profile settings"
+        },
+        {
+          "key": "preferences",
+          "title": "Preferences",
+          "path": "/settings/preferences",
+          "icon": "preferences",
+          "roles": ["admin", "user", "manager"],
+          "description": "Application preferences"
+        },
+        {
+          "key": "security",
+          "title": "Security",
+          "path": "/settings/security",
+          "icon": "security",
+          "roles": ["admin", "user", "manager"],
+          "description": "Security and privacy settings"
+        }
+      ]
+    },
+    {
+      "key": "reports",
+      "title": "Reports",
+      "icon": "analytics",
+      "items": [
+        {
+          "key": "analytics",
+          "title": "Analytics",
+          "path": "/reports/analytics",
+          "icon": "analytics",
+          "roles": ["admin", "manager"],
+          "description": "Business analytics and insights"
+        },
+        {
+          "key": "user-reports",
+          "title": "User Reports",
+          "path": "/reports/users",
+          "icon": "report",
+          "roles": ["admin", "manager"],
+          "description": "User activity reports"
+        },
+        {
+          "key": "system-reports",
+          "title": "System Reports",
+          "path": "/reports/system",
+          "icon": "system",
+          "roles": ["admin"],
+          "description": "System performance reports"
+        }
+      ]
+    }
+  ],
+  "quickActions": [
+    {
+      "key": "add-user",
+      "name": "Add User",
+      "path": "/users/new",
+      "icon": "add_user",
+      "roles": ["admin", "manager"]
+    },
+    {
+      "key": "create-report",
+      "name": "New Report",
+      "path": "/reports/new",
+      "icon": "add_report",
+      "roles": ["admin", "manager"]
+    },
+    {
+      "key": "view-logs",
+      "name": "View Logs",
+      "path": "/logs",
+      "icon": "logs",
+      "roles": ["admin"]
+    },
+    {
+      "key": "settings",
+      "name": "Settings",
+      "path": "/settings",
+      "icon": "settings",
+      "roles": ["admin", "user", "manager"]
+    }
+  ],
+  "roleBasedGreetings": {
+    "admin": "System Administrator",
+    "manager": "Department Manager",
+    "user": "Team Member",
+    "guest": "Guest User"
+  },
+  "appInfo": {
+    "name": "StatusGear Admin",
+    "version": "2.1.0",
+    "environment": "production"
+  }
+}

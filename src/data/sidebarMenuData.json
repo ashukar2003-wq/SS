@@ -1,0 +1,394 @@
+{
+  "appInfo": {
+    "name": "StatusGear ERP",
+    "tagline": "Enterprise Resource Planning",
+    "version": "3.2.0",
+    "environment": "Production"
+  },
+  "navigationSections": [
+    {
+      "key": "management",
+      "title": "Management",
+      "icon": "dashboard",
+      "order": 1,
+      "defaultExpanded": true,
+      "roles": ["admin", "manager", "supervisor"],
+      "items": [
+        {
+          "key": "dashboard",
+          "title": "Dashboard",
+          "path": "/dashboard",
+          "icon": "dashboard",
+          "badge": null,
+          "description": "Overview of all operations",
+          "roles": ["admin", "manager", "supervisor", "hr", "doctor", "staff"],
+          "permissions": ["view_dashboard"]
+        },
+        {
+          "key": "projects",
+          "title": "Project Management",
+          "path": "/projects",
+          "icon": "project",
+          "badge": "12",
+          "description": "Manage projects and tasks",
+          "roles": ["admin", "manager", "supervisor"],
+          "permissions": ["view_projects"]
+        },
+        {
+          "key": "analytics",
+          "title": "Analytics & Reports",
+          "path": "/analytics",
+          "icon": "analytics",
+          "badge": null,
+          "description": "Business intelligence and reporting",
+          "roles": ["admin", "manager", "supervisor"],
+          "permissions": ["view_analytics"]
+        }
+      ]
+    },
+    {
+      "key": "hr",
+      "title": "Human Resources",
+      "icon": "users",
+      "order": 2,
+      "defaultExpanded": false,
+      "roles": ["admin", "hr", "manager"],
+      "items": [
+        {
+          "key": "employees",
+          "title": "Employee Management",
+          "path": "/employees",
+          "icon": "employee",
+          "badge": null,
+          "description": "Manage employee records",
+          "roles": ["admin", "hr", "manager"],
+          "permissions": ["view_employees"]
+        },
+        {
+          "key": "attendance",
+          "title": "Attendance & Time",
+          "path": "/attendance",
+          "icon": "clock",
+          "badge": "3",
+          "description": "Track time and attendance",
+          "roles": ["admin", "hr", "manager"],
+          "permissions": ["view_attendance"]
+        },
+        {
+          "key": "payroll",
+          "title": "Payroll & Benefits",
+          "path": "/payroll",
+          "icon": "money",
+          "badge": null,
+          "description": "Manage compensation",
+          "roles": ["admin", "hr"],
+          "permissions": ["view_payroll"]
+        },
+        {
+          "key": "recruitment",
+          "title": "Recruitment",
+          "path": "/recruitment",
+          "icon": "hiring",
+          "badge": "5",
+          "description": "Hiring and onboarding",
+          "roles": ["admin", "hr"],
+          "permissions": ["view_recruitment"]
+        }
+      ]
+    },
+    {
+      "key": "operations",
+      "title": "Operations",
+      "icon": "operations",
+      "order": 3,
+      "defaultExpanded": false,
+      "roles": ["admin", "manager", "operations"],
+      "items": [
+        {
+          "key": "inventory",
+          "title": "Inventory Management",
+          "path": "/inventory",
+          "icon": "inventory",
+          "badge": "Low Stock",
+          "description": "Track and manage inventory",
+          "roles": ["admin", "manager", "operations"],
+          "permissions": ["view_inventory"]
+        },
+        {
+          "key": "procurement",
+          "title": "Procurement",
+          "path": "/procurement",
+          "icon": "procurement",
+          "badge": null,
+          "description": "Purchase and supplier management",
+          "roles": ["admin", "manager", "operations"],
+          "permissions": ["view_procurement"]
+        },
+        {
+          "key": "quality",
+          "title": "Quality Control",
+          "path": "/quality",
+          "icon": "quality",
+          "badge": null,
+          "description": "Quality assurance processes",
+          "roles": ["admin", "manager", "operations"],
+          "permissions": ["view_quality"]
+        }
+      ]
+    },
+    {
+      "key": "finance",
+      "title": "Finance",
+      "icon": "finance",
+      "order": 4,
+      "defaultExpanded": false,
+      "roles": ["admin", "finance", "manager"],
+      "items": [
+        {
+          "key": "accounting",
+          "title": "Accounting",
+          "path": "/accounting",
+          "icon": "accounting",
+          "badge": null,
+          "description": "Financial accounting",
+          "roles": ["admin", "finance"],
+          "permissions": ["view_accounting"]
+        },
+        {
+          "key": "invoicing",
+          "title": "Invoicing & Billing",
+          "path": "/invoicing",
+          "icon": "invoice",
+          "badge": "7",
+          "description": "Invoice management",
+          "roles": ["admin", "finance", "manager"],
+          "permissions": ["view_invoicing"]
+        },
+        {
+          "key": "budgeting",
+          "title": "Budgeting",
+          "path": "/budgeting",
+          "icon": "budget",
+          "badge": null,
+          "description": "Budget planning and tracking",
+          "roles": ["admin", "finance", "manager"],
+          "permissions": ["view_budgeting"]
+        }
+      ]
+    },
+    {
+      "key": "healthcare",
+      "title": "Healthcare",
+      "icon": "medical",
+      "order": 5,
+      "defaultExpanded": false,
+      "roles": ["admin", "doctor", "nurse", "medical_staff"],
+      "items": [
+        {
+          "key": "patients",
+          "title": "Patient Registry",
+          "path": "/patients",
+          "icon": "patient",
+          "badge": null,
+          "description": "Patient management",
+          "roles": ["admin", "doctor", "nurse", "medical_staff"],
+          "permissions": ["view_patients"]
+        },
+        {
+          "key": "appointments",
+          "title": "Appointments",
+          "path": "/appointments",
+          "icon": "appointment",
+          "badge": "23",
+          "description": "Schedule and manage appointments",
+          "roles": ["admin", "doctor", "nurse", "medical_staff"],
+          "permissions": ["view_appointments"]
+        },
+        {
+          "key": "opd",
+          "title": "OPD Management",
+          "path": "/opd",
+          "icon": "opd",
+          "badge": null,
+          "description": "Outpatient department",
+          "roles": ["admin", "doctor", "nurse"],
+          "permissions": ["view_opd"]
+        },
+        {
+          "key": "ipd",
+          "title": "IPD Management",
+          "path": "/ipd",
+          "icon": "ipd",
+          "badge": null,
+          "description": "Inpatient department",
+          "roles": ["admin", "doctor", "nurse"],
+          "permissions": ["view_ipd"]
+        },
+        {
+          "key": "icu",
+          "title": "ICU Management",
+          "path": "/icu",
+          "icon": "icu",
+          "badge": "Critical",
+          "description": "Intensive care unit",
+          "roles": ["admin", "doctor", "nurse"],
+          "permissions": ["view_icu"]
+        },
+        {
+          "key": "ot",
+          "title": "OT Management",
+          "path": "/ot",
+          "icon": "ot",
+          "badge": null,
+          "description": "Operation theater",
+          "roles": ["admin", "doctor", "nurse"],
+          "permissions": ["view_ot"]
+        },
+        {
+          "key": "laboratory",
+          "title": "Laboratory",
+          "path": "/laboratory",
+          "icon": "lab",
+          "badge": null,
+          "description": "Lab tests and diagnostics",
+          "roles": ["admin", "doctor", "lab_tech"],
+          "permissions": ["view_laboratory"]
+        },
+        {
+          "key": "radiology",
+          "title": "Radiology",
+          "path": "/radiology",
+          "icon": "radiology",
+          "badge": null,
+          "description": "Imaging and radiology",
+          "roles": ["admin", "doctor", "radiologist"],
+          "permissions": ["view_radiology"]
+        },
+        {
+          "key": "doctors",
+          "title": "Doctor Management",
+          "path": "/doctors",
+          "icon": "doctor",
+          "badge": null,
+          "description": "Medical staff management",
+          "roles": ["admin", "manager"],
+          "permissions": ["view_doctors"]
+        }
+      ]
+    },
+    {
+      "key": "administration",
+      "title": "Administration",
+      "icon": "admin",
+      "order": 6,
+      "defaultExpanded": false,
+      "roles": ["admin", "manager"],
+      "items": [
+        {
+          "key": "master-data",
+          "title": "Master Data",
+          "path": "/master-data",
+          "icon": "database",
+          "badge": null,
+          "description": "System configuration",
+          "roles": ["admin"],
+          "permissions": ["view_master_data"]
+        },
+        {
+          "key": "user-management",
+          "title": "User Management",
+          "path": "/users",
+          "icon": "user_management",
+          "badge": null,
+          "description": "User accounts and roles",
+          "roles": ["admin"],
+          "permissions": ["view_users"]
+        },
+        {
+          "key": "system-settings",
+          "title": "System Settings",
+          "path": "/settings",
+          "icon": "settings",
+          "badge": null,
+          "description": "System configuration",
+          "roles": ["admin"],
+          "permissions": ["view_settings"]
+        },
+        {
+          "key": "audit-logs",
+          "title": "Audit Logs",
+          "path": "/audit",
+          "icon": "audit",
+          "badge": null,
+          "description": "System activity logs",
+          "roles": ["admin"],
+          "permissions": ["view_audit"]
+        }
+      ]
+    }
+  ],
+  "quickActions": [
+    {
+      "key": "add_patient",
+      "name": "Add Patient",
+      "icon": "add_patient",
+      "path": "/patients/new",
+      "roles": ["admin", "doctor", "nurse", "medical_staff"]
+    },
+    {
+      "key": "schedule_appointment",
+      "name": "Schedule",
+      "icon": "calendar",
+      "path": "/appointments/new",
+      "roles": ["admin", "doctor", "nurse", "medical_staff"]
+    },
+    {
+      "key": "emergency",
+      "name": "Emergency",
+      "icon": "emergency",
+      "path": "/emergency",
+      "roles": ["admin", "doctor", "nurse"]
+    },
+    {
+      "key": "reports",
+      "name": "Reports",
+      "icon": "reports",
+      "path": "/reports",
+      "roles": ["admin", "manager", "supervisor"]
+    }
+  ],
+  "userSettings": [
+    {
+      "key": "profile",
+      "name": "Profile",
+      "icon": "profile",
+      "path": "/profile"
+    },
+    {
+      "key": "preferences",
+      "name": "Preferences",
+      "icon": "preferences",
+      "path": "/preferences"
+    },
+    {
+      "key": "notifications",
+      "name": "Notifications",
+      "icon": "notifications",
+      "path": "/notifications"
+    }
+  ],
+  "roleBasedGreetings": {
+    "admin": "System Administrator",
+    "manager": "Department Manager",
+    "supervisor": "Team Supervisor",
+    "hr": "HR Specialist",
+    "doctor": "Medical Professional",
+    "nurse": "Healthcare Provider",
+    "medical_staff": "Medical Team Member",
+    "operations": "Operations Specialist",
+    "finance": "Finance Professional",
+    "lab_tech": "Laboratory Technician",
+    "radiologist": "Radiology Specialist",
+    "staff": "Team Member"
+  }
+}
